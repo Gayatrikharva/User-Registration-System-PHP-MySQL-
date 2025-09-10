@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url("moneyheist-bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #1c1c1c;
+    border: 2px solid crimson;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px crimson;
+    max-width: 500px;
+    width: 100%;
+}
+
+.title {
+    font-family: 'Anton', sans-serif;
+    font-size: 32px;
+    text-align: center;
+    color: crimson;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.form .input_field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input_field label {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 6px;
+}
+
+.input_field .input,
+.input_field .textarea,
+.input_field .custom_select select {
+    padding: 10px 12px;
+    border: 1px solid crimson;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #111;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.input_field .input:focus,
+.input_field .textarea:focus,
+.input_field .custom_select select:focus {
+    border-color: white;
+    background-color: #222;
+    outline: none;
+}
+
+.input_field .textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.input_field.terms {
+    flex-direction: row;
+    align-items: center;
+}
+
+.input_field.terms p {
+    margin-left: 10px;
+    font-size: 14px;
+    color: #bbb;
+}
+
+.input_field .btn {
+    background-color: crimson;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.input_field .btn:hover {
+    background-color: #b30000;
+}
+
+@media (max-width: 500px) {
+    .container {
+        margin: 20px;
+        padding: 30px 20px;
+    }
+}
